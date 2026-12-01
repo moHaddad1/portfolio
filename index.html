@@ -73,6 +73,15 @@
     rel="stylesheet"
   />
 
+  <!-- Preload Hero WebP Portrait for Instant LCP -->
+  <link
+    rel="preload"
+    as="image"
+    type="image/webp"
+    href="assets/images/me.webp"
+    fetchpriority="high"
+  />
+
   <!-- Modular Stylesheets -->
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/base.css" />
@@ -129,9 +138,13 @@
       <div class="hero-right-stage">
         <div class="hero-portrait-wrap">
           <img
-            src="assets/images/me.jpeg"
+            src="assets/images/me.webp"
             alt="Mohamed Alhaddad — Computer Science Undergraduate and Aspiring Full-Stack Developer"
             class="hero-portrait"
+            width="1200"
+            height="1602"
+            fetchpriority="high"
+            decoding="async"
           />
         </div>
       </div>
